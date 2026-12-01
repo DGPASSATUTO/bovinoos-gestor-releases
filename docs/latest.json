@@ -1,20 +1,20 @@
 {
   "assets": [
     {
-      "browser_download_url": "https://github.com/DGPASSATUTO/bovinoos-gestor-releases/releases/download/v1.0.185/BovinoOS-Gestor_1.0.185-arm64.apk",
+      "browser_download_url": "https://github.com/DGPASSATUTO/bovinoos-gestor-releases/releases/download/v1.0.186/BovinoOS-Gestor_1.0.186-arm64.apk",
       "content_type": "application/vnd.android.package-archive",
-      "name": "BovinoOS-Gestor_1.0.185-arm64.apk",
-      "size": 24316909
+      "name": "BovinoOS-Gestor_1.0.186-arm64.apk",
+      "size": 24318581
     },
     {
-      "browser_download_url": "https://github.com/DGPASSATUTO/bovinoos-gestor-releases/releases/download/v1.0.185/BovinoOS-Gestor_1.0.185.apk",
+      "browser_download_url": "https://github.com/DGPASSATUTO/bovinoos-gestor-releases/releases/download/v1.0.186/BovinoOS-Gestor_1.0.186.apk",
       "content_type": "application/vnd.android.package-archive",
-      "name": "BovinoOS-Gestor_1.0.185.apk",
-      "size": 44213016
+      "name": "BovinoOS-Gestor_1.0.186.apk",
+      "size": 44215736
     }
   ],
   "body": "Atualização automática oficial do BovinoOS Gestor.",
   "draft": false,
   "prerelease": false,
-  "tag_name": "v1.0.185"
+  "tag_name": "v1.0.186"
 }
